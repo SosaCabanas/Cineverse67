@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineVerse | Descubre tu próximo entretenimiento</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span>✦</span> CineVerse
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#cuestionario">Descubrir</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="tag">TU UNIVERSO DE ENTRETENIMIENTO</span>
+
+                <h1>
+                    ¿Qué vas a ver o jugal <span>hoy? UwU</span>
+                </h1>
+
+                <p>
+                    Descubre películas, series y videojuegos
+                    seleccionados según tus gustos.
+                </p>
+
+                <a href="#cuestionario" class="primary-button">
+                    Vamo a darle →
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <span>🎬</span>
+                <span>🎮</span>
+                <span>📺</span>
+            </div>
+
+        </section>
+
+
+        <!-- CUESTIONARIO -->
+
+        <section class="quiz-section" id="cuestionario">
+
+            <div class="section-heading">
+                <span class="tag">RECOMENDADOR INTELIGENTE</span>
+                <h2>Encuentra tu próxima aventura</h2>
+                <p>Responde algunas preguntas para descubrir algo nuevo.</p>
+            </div>
+
+            <div class="quiz-container" id="quizContainer">
+
+                <div class="progress-info">
+                    <span id="questionNumber">Pregunta 1 de 4</span>
+                    <span id="progressPercent">25%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <h3 id="questionTitle">
+                    ¿Qué quieres descubrir?
+                </h3>
+
+                <p id="questionDescription">
+                    Selecciona una categoría.
+                </p>
+
+                <div class="options-container" id="optionsContainer">
+                </div>
+
+                <div class="quiz-buttons">
+
+                    <button id="backButton" class="secondary-button" type="button" disabled>
+                        ← Anterior
+                    </button>
+
+                    <button id="nextButton" class="primary-button" type="button" disabled>
+                        Continuar →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTADOS -->
+
+        <section class="results-section" id="resultsSection" hidden>
+
+            <div class="section-heading">
+
+                <span class="tag">TUS RESULTADOS</span>
+
+                <h2>Encontramos algo para ti</h2>
+
+                <p id="resultDescription">
+                    Estas recomendaciones coinciden con tus preferencias.
+                </p>
+
+            </div>
+
+            <div class="recommendations-grid" id="recommendationsGrid">
+            </div>
+
+            <button id="restartButton" class="primary-button" type="button">
+                ↻ Volver a comenzar
+            </button>
+
+        </section>
+
+
+        <!-- ACERCA DE -->
+
+        <section class="about-section" id="acerca">
+
+            <span class="tag">Descubre tus gustos</span>
+
+            <p>
+                CineVerse sirve para darte recomendaciones dependiendo de tu mood o tus ganas de divertirte, adentrate en el mundo del entretenimiento y del gaming1!!
+
+            </p>
+
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 CineVerse | Tu entretenimiento, a tu manera.</p>
+    </footer>
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+</html>
